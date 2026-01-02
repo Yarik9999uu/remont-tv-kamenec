@@ -1,0 +1,566 @@
+<!DOCTYPE html> 
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ремонт телевизоров в Каменце | Мастер Сергей</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <!-- Шапка -->
+    <header class="header">
+        <div class="container">
+            <div class="header-inner">
+                <div class="logo">
+                    <i class="fas fa-tv"></i>
+                    <span class="logo-text">Ремонт ТВ <strong>Сергей</strong></span>
+                </div>
+                <nav class="nav">
+                    <a href="#services">Услуги</a>
+                    <a href="#prices">Цены</a>
+                    <a href="#about">О мастере</a>
+                    <a href="#reviews">Отзывы</a>
+                    <a href="#contacts">Контакты</a>
+                </nav>
+                <div class="phone-header">
+                    <i class="fas fa-phone"></i>
+                    <a href="tel:+375297287377">+375 (29) 728-73-77</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Главный баннер -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Ремонт телевизоров в Каменце <span>с выездом на дом</span></h1> <!--btn btn-secondary   btn btn-primary-->
+                <p class="hero-subtitle">• Гарантия 6 месяцев • Опыт 12+ лет</p>
+                <div class="hero-buttons">
+                    <a href="tel:+375297287377" class="btn btn-primary">
+                    Позвонить сейчас
+                </a>
+                    <a href="viber://chat?number=375297287377" 
+                   class="btn btn-secondary"
+                   onclick="return openViber('375297287377')">
+                   Написать в Viber
+                </a>
+                </div>
+                <div class="hero-features">
+                    <div class="feature">
+                        <i class="fas fa-clock"></i>
+                        <span>Выезд за 60 минут</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-tools"></i>
+                        <span>Своя мастерская</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Гарантия</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-ruble-sign"></i>
+                        <span>Честные цены</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Услуги -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Какие телевизоры я ремонтирую</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tv"></i>
+                    </div>
+                    <h3>Все виды телевизоров</h3>
+                    <p>ЖК (LCD), LED, OLED, плазменные панели. Работаю с Samsung, LG, Sony, Philips, Panasonic и другими брендами.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Ремонт любой сложности</h3>
+                    <p>Замена матрицы, блока питания, подсветки. Устранение проблем с изображением, звуком, SmartTV.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Выезд на дом</h3>
+                    <p>Приеду в любую точку Каменца и района. Диагностика на дому при последующем ремонте.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Настройка и подключение</h3>
+                    <p>Настройка SmartTV, подключение к интернету, ремонт пультов ДУ, установка ТВ-приставок.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Цены -->
+    <section id="prices" class="prices">
+        <div class="container">
+            <h2 class="section-title">Примерные цены на услуги</h2>
+            <p class="section-subtitle">Точная стоимость определяется после диагностики</p>
+            
+            <div class="prices-table">
+                <div class="price-row">
+                    <div class="service-name">Диагностика</div>
+                    <div class="service-price">15 руб.*</div>
+                </div>
+                <div class="price-row">
+                    <div class="service-name">Мелкий ремонт (конденсаторы, предохранители)</div>
+                    <div class="service-price">от 30 руб.</div>
+                </div>
+                <div class="price-row">
+                    <div class="service-name">Замена блока питания</div>
+                    <div class="service-price">от 80 руб.</div>
+                </div>
+                <div class="price-row">
+                    <div class="service-name">Замена ламп/ленты подсветки</div>
+                    <div class="service-price">от 100 руб.</div>
+                </div>
+                <div class="price-row">
+                    <div class="service-name">Ремонт звукового тракта</div>
+                    <div class="service-price">от 50 руб.</div>
+                </div>
+                <div class="price-row">
+                    <div class="service-name">Чистка от пыли, профилактика</div>
+                    <div class="service-price">от 40 руб.</div>
+                </div>
+            </div>
+            
+            <p class="price-note">* Бесплатно при последующем ремонте у меня. Гарантия на все работы — 6 месяцев.</p>
+        </div>
+    </section>
+
+    <!-- О мастере -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">Мастер Сергей</h2>
+                    <p>Здравствуйте! Меня зовут Сергей, я профессиональный мастер по ремонту телевизоров с более чем 12-летним опытом работы.</p>
+                    <p>Живу и работаю в Каменце. В моём арсенале есть всё необходимое оборудование как для выездного ремонта на дому, так и для сложных случаев в своей мастерской.</p>
+                    <p>Я ценю время и доверие своих клиентов, поэтому всегда:</p>
+                    <ul class="about-list">
+                        <li><i class="fas fa-check"></i> Провожу диагностику</li>
+                        <li><i class="fas fa-check"></i> Называю точную цену ДО начала работ</li>
+                        <li><i class="fas fa-check"></i> Использую качественные запчасти</li>
+                        <li><i class="fas fa-check"></i> Даю гарантию на работу и детали</li>
+                    </ul>
+                    <p>Ваш телевизор будет работать как новый!</p>
+                </div>
+                <div class="about-image">
+                    <!-- Замените master-photo.jpg на фото Сергея -->
+                    <img src="images/master-photo.jpg" alt="Мастер Сергей" class="master-photo">
+                    <div class="experience-badge">
+                        <span class="years">12+</span>
+                        <span class="text">лет<br>опыта</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section id="reviews" class="reviews">
+        <div class="container">
+            <h2 class="section-title">Отзывы клиентов</h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-author">Анна, Каменец</div>
+                        <div class="review-date">15 марта 2025</div>
+                    </div>
+                    <div class="review-text">
+                        <p>Телевизор Samsung перестал включаться. Сергей приехал в тот же день, за 40 минут всё починил прямо у меня дома. Цену назвал сразу и не увеличил. Очень вежливый и аккуратный мастер. Спасибо!</p>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-author">Игорь Петрович, д. Верховичи</div>
+                        <div class="review-date">10 февраля 2025</div>
+                    </div>
+                    <div class="review-text">
+                        <p>Привёз в мастерскую старый LG с полосами на экране. Сергей заменил матрицу, всё сделано качественно, с гарантией. Телевизор снова радует. Цена адекватная. Рекомендую!</p>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-author">Ольга, Каменец</div>
+                        <div class="review-date">28 января 2025</div>
+                    </div>
+                    <div class="review-text">
+                        <p>Не работал звук на телевизоре Sony. Мастер приехал быстро, нашёл проблему (отошёл шлейф), всё исправил. Бесплатная диагностика, честная цена. Буду рекомендовать знакомым!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== РАЗДЕЛ КОНТАКТОВ ===== -->
+<section class="contacts" id="contacts">
+    <div class="container">
+        <h2 class="section-title">Как связаться</h2>
+        <p class="section-subtitle">Выберите удобный способ связи</p>
+        
+        <div class="contacts-grid">
+            <!-- 1. ТЕЛЕФОН -->
+            <div class="contact-card phone-card">
+                <div class="contact-icon">
+                    <i class="fas fa-phone-alt"></i>
+                </div>
+                <h3>Телефон</h3>
+                <p>Позвоните прямо сейчас</p>
+                <a href="tel:+375297287377" class="contact-link phone-link">
+                    +375 (29) 728-73-77
+                </a>
+            </div>
+            
+            <!-- 2. VIBER -->
+            <div class="contact-card viber-card">
+                <div class="contact-icon">
+                    <i class="fab fa-viber"></i>
+                </div>
+                <h3>Viber</h3>
+                <p>Напишите в чат</p>
+                <a href="viber://chat?number=375297287377" 
+                   class="contact-link viber-link"
+                   onclick="return openViber('375297287377')">
+                    Написать в Viber
+                </a>
+            </div>
+            
+            <!-- 3. TELEGRAM -->
+            <div class="contact-card telegram-card">
+                <div class="contact-icon">
+                    <i class="fab fa-telegram"></i>
+                </div>
+                <h3>Telegram</h3>
+                <p>Быстрая связь</p>
+                <a href="tg://resolve?domain=remont_tv_sergey" 
+                   class="contact-link telegram-link">
+                    @remont_tv_sergey
+                </a>
+            </div>
+            
+            <!-- 4. АДРЕС -->
+            <div class="contact-card address-card">
+                <div class="contact-icon">
+                    <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <h3>Мастерская</h3>
+                <p>г. Каменец</p>
+                <div class="contact-address">
+                    ул. Брестская 32
+                </div>
+            </div>
+        </div>
+        
+        <!-- КНОПКИ ДЛЯ МОБИЛЬНЫХ -->
+        <div class="mobile-buttons">
+            <a href="tel:+375297287377" class="mobile-btn call-btn">
+                <i class="fas fa-phone"></i> Позвонить
+            </a>
+            <a href="viber://add?number=375297287377" 
+               class="mobile-btn viber-btn"
+               onclick="return openViber('375297287377')">
+                <i class="fab fa-viber"></i> Viber
+            </a>
+            <a href="tg://resolve?domain=remont_tv_sergey" 
+               class="mobile-btn telegram-btn">
+                <i class="fab fa-telegram"></i> Telegram
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- СКРИПТ ДЛЯ VIBER -->
+<script>
+function openViber(phone) {
+    // Пробуем открыть Viber
+    window.location.href = 'viber://add?number=' + phone;
+    
+    // Если через 1 секунду не открылось
+    setTimeout(function() {
+        if (document.hasFocus()) {
+            // Показываем инструкцию
+            showViberHelp(phone);
+        }
+    }, 1000);
+    
+    return false;
+}
+
+function showViberHelp(phone) {
+    const helpText = `
+        Viber не открылся автоматически.\n\n
+        Сделайте вручную:\n
+        1. Откройте приложение Viber\n
+        2. Нажмите "+" → "Новый чат"\n
+        3. Введите номер: +${phone}\n\n
+        Или просто позвоните по этому номеру.
+    `;
+    
+    if (confirm(helpText)) {
+        window.location.href = 'tel:+' + phone;
+    }
+}
+</script>
+
+<!-- СТИЛИ ДЛЯ КОНТАКТОВ -->
+<style>
+/* ОБЩИЕ СТИЛИ ДЛЯ РАЗДЕЛА */
+.contacts {
+    padding: 80px 0;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.contacts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+
+/* КАРТОЧКИ КОНТАКТОВ */
+.contact-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+    border-top: 5px solid transparent;
+}
+
+.contact-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+.phone-card {
+    border-top-color: #3498db;
+}
+
+.viber-card {
+    border-top-color: #7360f2;
+}
+
+.telegram-card {
+    border-top-color: #0088cc;
+}
+
+.address-card {
+    border-top-color: #2ecc71;
+}
+
+/* ИКОНКИ */
+.contact-icon {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    color: white;
+}
+
+.phone-card .contact-icon {
+    background: #3498db;
+}
+
+.viber-card .contact-icon {
+    background: #7360f2;
+}
+
+.telegram-card .contact-icon {
+    background: #0088cc;
+}
+
+.address-card .contact-icon {
+    background: #2ecc71;
+}
+
+/* ТЕКСТ */
+.contact-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+
+.contact-card > p {
+    color: #7f8c8d;
+    margin-bottom: 15px;
+}
+
+/* ССЫЛКИ */
+.contact-link {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin: 10px 0;
+    transition: all 0.3s;
+}
+
+.phone-link {
+    background: #3498db;
+    color: white;
+}
+
+.phone-link:hover {
+    background: #2980b9;
+    transform: scale(1.05);
+}
+
+.viber-link {
+    background: #7360f2;
+    color: white;
+}
+
+.viber-link:hover {
+    background: #5a4bd1;
+    transform: scale(1.05);
+}
+
+.telegram-link {
+    background: #0088cc;
+    color: white;
+}
+
+.telegram-link:hover {
+    background: #0077b5;
+    transform: scale(1.05);
+}
+
+.contact-address {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #2c3e50;
+    margin: 15px 0;
+    padding: 10px;
+    background: #f8f9fa;
+    border-radius: 8px;
+}
+
+.contact-note {
+    font-size: 0.9rem;
+    color: #95a5a6;
+    margin-top: 15px;
+    font-style: italic;
+}
+
+/* МОБИЛЬНЫЕ КНОПКИ */
+.mobile-buttons {
+    display: none;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 40px;
+    max-width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.mobile-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 18px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: white;
+    transition: transform 0.3s;
+}
+
+.mobile-btn:hover {
+    transform: translateY(-3px);
+}
+
+.call-btn {
+    background: linear-gradient(135deg, #3498db, #2980b9);
+}
+
+.viber-btn {
+    background: linear-gradient(135deg, #7360f2, #5a4bd1);
+}
+
+.telegram-btn {
+    background: linear-gradient(135deg, #0088cc, #0077b5);
+}
+
+/* АДАПТИВНОСТЬ */
+@media (max-width: 768px) {
+    .contacts-grid {
+        display: none; /* Скрываем карточки на мобильных */
+    }
+    
+    .mobile-buttons {
+        display: flex; /* Показываем большие кнопки */
+    }
+    
+    .contacts {
+        padding: 50px 0;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+}
+
+@media (min-width: 769px) {
+    .mobile-buttons {
+        display: none; /* Скрываем кнопки на десктопе */
+    }
+}
+</style>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-tv"></i>
+                    <span>Ремонт телевизоров в Каменце<br>Мастер Сергей</span>
+                </div>
+                <div class="footer-contacts">
+                    <p><i class="fas fa-phone"></i> <a href="tel:+375297287377">+375 (29) 728-73-77</a></p>
+                    <p><i class="fas fa-map-marker-alt"></i> г. Каменец и район</p>
+                </div>
+                <div class="footer-copyright">
+                    <p>© 2026 Ремонт телевизоров Сергей. Все права защищены.</p>
+                    <p>Диагностика бесплатно при последующем ремонте. Гарантия 6 месяцев.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Кнопка "Наверх" -->
+    <a href="#" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
